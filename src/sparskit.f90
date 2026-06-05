@@ -642,4 +642,4 @@ subroutine amuxd ( n, x, y, diag, ndiag, idiag, ioff )
     return
   end
 
-end module
+end module sparskit

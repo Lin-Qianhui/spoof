@@ -20,5 +20,5 @@ program main
 
     print *, sum(vec)
 
-end program
+end program main
 

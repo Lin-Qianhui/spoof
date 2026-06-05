@@ -186,4 +186,4 @@ module Spoof
         call amuxd(self%ndiag, vector, product, self%data, self%ndiag, self%idiag, self%offsets)
     end function
 
-end module
+end module Spoof
